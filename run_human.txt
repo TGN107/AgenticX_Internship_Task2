@@ -1,0 +1,287 @@
+Run started: 2026-12-23 22:58:12
+Saving log to: C:\Users\HP\OneDrive\Desktop\bootcamp_rag_langchain_agentic\multi_agent_writing_team\run_human.txt
+Model: llama3.2 (local, Ollama) | human mode: ask
+
+######################################################################
+TASK 1 of 1: DNS resolution (10-12 words, max 2 rejections)
+######################################################################
+
+=== PLANNER: turning the task into a checklist ===
+Task: Explain 'DNS resolution' to a first-year university student in 10 to 12 words. Include a clear definition, one concrete example and one limitation or common misunderstanding.
+Checklist:
+  - DNS resolution is the process of finding a domain's IP address.
+  - When you type a website's URL, DNS resolution looks up its IP address.
+  - DNS resolution is not instantaneous, as it relies on DNS servers.
+Length rule (checked by Python): 10 to 12 words
+
+=== WORKER: writing the draft (attempt 1) ===
+Draft (55 words):
+DNS resolution is the process of finding a domain's IP address. When you type a website's URL, DNS resolution looks up its IP address. 
+
+For example, when you type google.com, DNS resolution finds its IP address, which is 216.58.194.174. However, DNS resolution is not instantaneous, as it relies on DNS servers.
+
+=== REVIEWER: checking attempt 1 ===
+  Python word count: 55 (allowed 10-12) -> OUT OF RANGE
+  [MET] DNS resolution is the process of finding a domain's IP address.
+        evidence: "DNS resolution is the process of finding a domain's IP address." (quote found in draft: yes)
+  [MET] When you type a website's URL, DNS resolution looks up its IP address.
+        evidence: "When you type a website's URL, DNS resolution looks up its IP address." (quote found in draft: yes)
+  [NOT MET] DNS resolution is not instantaneous, as it relies on DNS servers.
+        evidence: "DNS resolution is not instantaneous, as it relies on DNS servers." (quote found in draft: yes)
+        (warning: marked NOT MET, but the evidence is a real quote from the draft, so the reviewer may be wrong)
+  Reviewer note (shown here, not sent to the worker): The draft does not fully address the limitation of DNS resolution, which is that it can be affected by DNS server failures or caching issues.
+  VERDICT: REJECTED (rejection 1 of 2)
+  Feedback for the worker: Too long: 55 words, need at most 12. Not satisfied: DNS resolution is not instantaneous, as it relies on DNS servers..
+
+[ROUTER] rejected 1 of 2 -> back to worker
+
+=== WORKER: writing the draft (attempt 2) ===
+Draft (53 words):
+DNS resolution is the process of finding a domain's IP address. When you type a website's URL, DNS resolution looks up its IP address. For example, when you type google.com, it finds its IP address, which is 216.58.194.174. However, DNS resolution relies on DNS servers, which can cause delays.
+
+=== REVIEWER: checking attempt 2 ===
+  Python word count: 53 (allowed 10-12) -> OUT OF RANGE
+  [MET] DNS resolution is the process of finding a domain's IP address.
+        evidence: "DNS resolution is the process of finding a domain's IP address." (quote found in draft: yes)
+  [MET] When you type a website's URL, DNS resolution looks up its IP address.
+        evidence: "When you type a website's URL, DNS resolution looks up its IP address." (quote found in draft: yes)
+  [NOT MET] DNS resolution is not instantaneous, as it relies on DNS servers.
+        evidence: "However, DNS resolution relies on DNS servers, which can cause delays." (quote found in draft: yes)
+        (warning: marked NOT MET, but the evidence is a real quote from the draft, so the reviewer may be wrong)
+  Reviewer note (shown here, not sent to the worker): Item 3 is missing the word 'is' to clearly state that DNS resolution is not instantaneous. Consider rephrasing to 'DNS resolution is not instantaneous, as it relies on DNS servers.'
+  VERDICT: REJECTED (rejection 2 of 2)
+  Feedback for the worker: Too long: 53 words, need at most 12. Not satisfied: DNS resolution is not instantaneous, as it relies on DNS servers..
+
+[ROUTER] rejection limit reached, best draft is too poor -> human_review
+
+=== HUMAN REVIEW: the best draft is still too poor to return on its own ===
+Why a human is needed:
+  - far too long: 53 words, need at most 12
+Reviewer's last feedback: Too long: 53 words, need at most 12. Not satisfied: DNS resolution is not instantaneous, as it relies on DNS servers..
+
+Best draft (attempt 2, 53 words):
+DNS resolution is the process of finding a domain's IP address. When you type a website's URL, DNS resolution looks up its IP address. For example, when you type google.com, it finds its IP address, which is 216.58.194.174. However, DNS resolution relies on DNS servers, which can cause delays.
+
+Accept this draft anyway? (yes/no):   Human ACCEPTED the draft.
+
+=== FINALIZE ===
+  Returning the draft the human accepted.
+
+======================================================================
+RESULT
+======================================================================
+Status: ACCEPTED by a human (the reviewer never approved it)
+Attempts: 2 | Rejections: 2
+  attempt 1: 55 words, 2/3 checklist items met, rejected
+  attempt 2: 53 words, 2/3 checklist items met, rejected
+Unresolved feedback: Too long: 53 words, need at most 12. Not satisfied: DNS resolution is not instantaneous, as it relies on DNS servers..
+
+FINAL TEXT:
+DNS resolution is the process of finding a domain's IP address. When you type a website's URL, DNS resolution looks up its IP address. For example, when you type google.com, it finds its IP address, which is 216.58.194.174. However, DNS resolution relies on DNS servers, which can cause delays.
+
+(task 1 took 238s)
+
+ALL TASKS DONE
+Run started: 2026-12-23 23:02:50
+Saving log to: C:\Users\HP\OneDrive\Desktop\bootcamp_rag_langchain_agentic\multi_agent_writing_team\run_human.txt
+Model: llama3.2 (local, Ollama) | human mode: ask
+
+######################################################################
+TASK 1 of 1: DNS resolution (5000-5200 words, max 2 rejections)
+######################################################################
+
+=== PLANNER: turning the task into a checklist ===
+Task: Explain 'DNS resolution' to a first-year university student in 5000 to 5200 words. Include a clear definition, one concrete example and one limitation or common misunderstanding.
+Checklist:
+  - DNS resolution is the process of finding an IP address associated with a domain name.
+  - The example of a DNS resolution is when you type a website's URL in your browser and it loads the correct content.
+  - A common limitation of DNS resolution is that it can be slow due to the need to query multiple DNS servers.
+Length rule (checked by Python): 5000 to 5200 words
+
+=== WORKER: writing the draft (attempt 1) ===
+Draft (401 words):
+DNS resolution is the process by which a device, typically a computer or smartphone, translates a domain name into an IP address that can be used to access the internet. This process allows users to access websites, email services, and other online resources using easy-to-remember domain names instead of cumbersome IP addresses. The DNS resolution process involves a series of queries to a network of specialized servers, known as DNS servers, that maintain a database of domain names and their corresponding IP addresses. When a user types a URL into their browser, the browser sends a request to a DNS server, which then queries other DNS servers to find the IP address associated with the domain name. This IP address is then used to establish a connection to the website's server, allowing the user to access the website's content.
+
+A concrete example of DNS resolution in action is when you type the URL of your favorite website into your browser. When you do this, your browser sends a request to a DNS server, which then queries other DNS servers to find the IP address associated with the domain name "example.com". Let's say the IP address for "example.com" is 192.0.2.1. The DNS server then returns this IP address to your browser, which uses it to establish a connection to the website's server. Once the connection is established, your browser can retrieve the website's content and display it on your screen. This process happens rapidly, often in a matter of milliseconds, making it seamless and convenient for users.
+
+One limitation of DNS resolution is that it can be slow due to the need to query multiple DNS servers. This is because DNS servers often cache the results of previous queries, which can lead to a delay if the DNS server needs to query other servers to find the IP address. Additionally, some DNS servers may be located in different geographic locations, which can result in slower response times due to the increased distance between the user's device and the DNS server. This can be particularly noticeable when accessing websites that are hosted in different countries or regions. Furthermore, some users may experience slower DNS resolution due to network congestion or other issues with their internet connection. Despite these limitations, DNS resolution remains an essential component of the internet, allowing users to access online resources with ease and convenience.
+
+=== REVIEWER: checking attempt 1 ===
+  Python word count: 401 (allowed 5000-5200) -> OUT OF RANGE
+  [MET] DNS resolution is the process of finding an IP address associated with a domain name.
+        evidence: "DNS resolution is the process by which a device, typically a computer or smartphone, trans" (quote found in draft: yes)
+  [MET] The example of a DNS resolution is when you type a website's URL in your browser and it loads the correct content.
+        evidence: "A concrete example of DNS resolution in action is when you type the URL of your favorite w" (quote found in draft: yes)
+  [MET] A common limitation of DNS resolution is that it can be slow due to the need to query multiple DNS servers.
+        evidence: "One limitation of DNS resolution is that it can be slow due to the need to query multiple " (quote found in draft: yes)
+  Reviewer note (shown here, not sent to the worker): The draft meets all the requirements, but could benefit from a more detailed explanation of the DNS resolution process and its limitations.
+  VERDICT: REJECTED (rejection 1 of 2)
+  Feedback for the worker: Too short: 401 words, need at least 5000.
+
+[ROUTER] rejected 1 of 2 -> back to worker
+
+=== WORKER: writing the draft (attempt 2) ===
+Draft (777 words):
+DNS resolution is the process by which a device, typically a computer or smartphone, translates a domain name into an IP address that can be used to access the internet. This process allows users to access websites, email services, and other online resources using easy-to-remember domain names instead of cumbersome IP addresses. The DNS resolution process involves a series of queries to a network of specialized servers, known as DNS servers, that maintain a database of domain names and their corresponding IP addresses. When a user types a URL into their browser, the browser sends a request to a DNS server, which then queries other DNS servers to find the IP address associated with the domain name. This IP address is then used to establish a connection to the website's server, allowing the user to access the website's content.
+
+A concrete example of DNS resolution in action is when you type the URL of your favorite website into your browser. When you do this, your browser sends a request to a DNS server, which then queries other DNS servers to find the IP address associated with the domain name "example.com". Let's say the IP address for "example.com" is 192.0.2.1. The DNS server then returns this IP address to your browser, which uses it to establish a connection to the website's server. Once the connection is established, your browser can retrieve the website's content and display it on your screen. This process happens rapidly, often in a matter of milliseconds, making it seamless and convenient for users. The speed and efficiency of DNS resolution are essential for a smooth online experience, as they enable users to quickly and easily access the vast array of online resources available.
+
+The DNS resolution process is a complex series of interactions between the user's device, the DNS server, and other DNS servers. When a user types a URL into their browser, the browser sends a request to a DNS server, which then queries a root DNS server to determine the domain name's top-level domain (TLD). The root DNS server then directs the DNS server to a TLD server, which in turn directs the DNS server to a domain name server (DNS) that maintains the database of IP addresses for the domain name. The DNS server then queries the DNS server associated with the domain name to retrieve the IP address, which is then returned to the user's browser. This process can involve multiple DNS servers and can take several milliseconds to complete, although most modern DNS servers are optimized to minimize latency and ensure fast resolution times.
+
+One limitation of DNS resolution is that it can be slow due to the need to query multiple DNS servers. This is because DNS servers often cache the results of previous queries, which can lead to a delay if the DNS server needs to query other servers to find the IP address. Additionally, some DNS servers may be located in different geographic locations, which can result in slower response times due to the increased distance between the user's device and the DNS server. This can be particularly noticeable when accessing websites that are hosted in different countries or regions. Furthermore, some users may experience slower DNS resolution due to network congestion or other issues with their internet connection. For example, if a user is connected to a slow or unreliable internet connection, the DNS resolution process may be slowed down, leading to longer loading times for websites. Despite these limitations, DNS resolution remains an essential component of the internet, allowing users to access online resources with ease and convenience.
+
+In addition to its limitations, DNS resolution also has some interesting implications and applications. For instance, DNS resolution can be used to track user behavior and monitor online activity. Some companies and organizations use DNS servers to monitor user behavior and track online activity, which can raise concerns about online privacy and security. Furthermore, DNS resolution can be used to implement content filtering and censorship, as governments and organizations can use DNS servers to block access to certain websites or online resources. However, these applications also raise important questions about online freedom and access to information.
+
+In conclusion, DNS resolution is a complex and essential process that enables users to access online resources using easy-to-remember domain names. While it has some limitations and implications, DNS resolution remains a critical component of the internet, allowing users to access online resources with ease and convenience. By understanding how DNS resolution works and its limitations, users can take steps to optimize their DNS resolution experience and ensure fast and reliable access to online resources.
+
+=== REVIEWER: checking attempt 2 ===
+  Python word count: 777 (allowed 5000-5200) -> OUT OF RANGE
+  [MET] DNS resolution is the process of finding an IP address associated with a domain name.
+        evidence: "DNS resolution is the process by which a device, typically a computer or smartphone, trans" (quote found in draft: yes)
+  [MET] The example of a DNS resolution is when you type a website's URL in your browser and it loads the correct content.
+        evidence: "A concrete example of DNS resolution in action is when you type the URL of your favorite w" (quote found in draft: yes)
+  [MET] A common limitation of DNS resolution is that it can be slow due to the need to query multiple DNS servers.
+        evidence: "One limitation of DNS resolution is that it can be slow due to the need to query multiple " (quote found in draft: yes)
+  Reviewer note (shown here, not sent to the worker): The draft meets all the requirements and clearly explains DNS resolution, its example, and limitation.
+  VERDICT: REJECTED (rejection 2 of 2)
+  Feedback for the worker: Too short: 777 words, need at least 5000.
+
+[ROUTER] rejection limit reached, best draft is too poor -> human_review
+
+=== HUMAN REVIEW: the best draft is still too poor to return on its own ===
+Why a human is needed:
+  - far too short: 777 words, need at least 5000
+Reviewer's last feedback: Too short: 777 words, need at least 5000.
+
+Best draft (attempt 2, 777 words):
+DNS resolution is the process by which a device, typically a computer or smartphone, translates a domain name into an IP address that can be used to access the internet. This process allows users to access websites, email services, and other online resources using easy-to-remember domain names instead of cumbersome IP addresses. The DNS resolution process involves a series of queries to a network of specialized servers, known as DNS servers, that maintain a database of domain names and their corresponding IP addresses. When a user types a URL into their browser, the browser sends a request to a DNS server, which then queries other DNS servers to find the IP address associated with the domain name. This IP address is then used to establish a connection to the website's server, allowing the user to access the website's content.
+
+A concrete example of DNS resolution in action is when you type the URL of your favorite website into your browser. When you do this, your browser sends a request to a DNS server, which then queries other DNS servers to find the IP address associated with the domain name "example.com". Let's say the IP address for "example.com" is 192.0.2.1. The DNS server then returns this IP address to your browser, which uses it to establish a connection to the website's server. Once the connection is established, your browser can retrieve the website's content and display it on your screen. This process happens rapidly, often in a matter of milliseconds, making it seamless and convenient for users. The speed and efficiency of DNS resolution are essential for a smooth online experience, as they enable users to quickly and easily access the vast array of online resources available.
+
+The DNS resolution process is a complex series of interactions between the user's device, the DNS server, and other DNS servers. When a user types a URL into their browser, the browser sends a request to a DNS server, which then queries a root DNS server to determine the domain name's top-level domain (TLD). The root DNS server then directs the DNS server to a TLD server, which in turn directs the DNS server to a domain name server (DNS) that maintains the database of IP addresses for the domain name. The DNS server then queries the DNS server associated with the domain name to retrieve the IP address, which is then returned to the user's browser. This process can involve multiple DNS servers and can take several milliseconds to complete, although most modern DNS servers are optimized to minimize latency and ensure fast resolution times.
+
+One limitation of DNS resolution is that it can be slow due to the need to query multiple DNS servers. This is because DNS servers often cache the results of previous queries, which can lead to a delay if the DNS server needs to query other servers to find the IP address. Additionally, some DNS servers may be located in different geographic locations, which can result in slower response times due to the increased distance between the user's device and the DNS server. This can be particularly noticeable when accessing websites that are hosted in different countries or regions. Furthermore, some users may experience slower DNS resolution due to network congestion or other issues with their internet connection. For example, if a user is connected to a slow or unreliable internet connection, the DNS resolution process may be slowed down, leading to longer loading times for websites. Despite these limitations, DNS resolution remains an essential component of the internet, allowing users to access online resources with ease and convenience.
+
+In addition to its limitations, DNS resolution also has some interesting implications and applications. For instance, DNS resolution can be used to track user behavior and monitor online activity. Some companies and organizations use DNS servers to monitor user behavior and track online activity, which can raise concerns about online privacy and security. Furthermore, DNS resolution can be used to implement content filtering and censorship, as governments and organizations can use DNS servers to block access to certain websites or online resources. However, these applications also raise important questions about online freedom and access to information.
+
+In conclusion, DNS resolution is a complex and essential process that enables users to access online resources using easy-to-remember domain names. While it has some limitations and implications, DNS resolution remains a critical component of the internet, allowing users to access online resources with ease and convenience. By understanding how DNS resolution works and its limitations, users can take steps to optimize their DNS resolution experience and ensure fast and reliable access to online resources.
+
+Accept this draft anyway? (yes/no):   Human ACCEPTED the draft.
+
+=== FINALIZE ===
+  Returning the draft the human accepted.
+
+======================================================================
+RESULT
+======================================================================
+Status: ACCEPTED by a human (the reviewer never approved it)
+Attempts: 2 | Rejections: 2
+  attempt 1: 401 words, 3/3 checklist items met, rejected
+  attempt 2: 777 words, 3/3 checklist items met, rejected
+Unresolved feedback: Too short: 777 words, need at least 5000.
+
+FINAL TEXT:
+DNS resolution is the process by which a device, typically a computer or smartphone, translates a domain name into an IP address that can be used to access the internet. This process allows users to access websites, email services, and other online resources using easy-to-remember domain names instead of cumbersome IP addresses. The DNS resolution process involves a series of queries to a network of specialized servers, known as DNS servers, that maintain a database of domain names and their corresponding IP addresses. When a user types a URL into their browser, the browser sends a request to a DNS server, which then queries other DNS servers to find the IP address associated with the domain name. This IP address is then used to establish a connection to the website's server, allowing the user to access the website's content.
+
+A concrete example of DNS resolution in action is when you type the URL of your favorite website into your browser. When you do this, your browser sends a request to a DNS server, which then queries other DNS servers to find the IP address associated with the domain name "example.com". Let's say the IP address for "example.com" is 192.0.2.1. The DNS server then returns this IP address to your browser, which uses it to establish a connection to the website's server. Once the connection is established, your browser can retrieve the website's content and display it on your screen. This process happens rapidly, often in a matter of milliseconds, making it seamless and convenient for users. The speed and efficiency of DNS resolution are essential for a smooth online experience, as they enable users to quickly and easily access the vast array of online resources available.
+
+The DNS resolution process is a complex series of interactions between the user's device, the DNS server, and other DNS servers. When a user types a URL into their browser, the browser sends a request to a DNS server, which then queries a root DNS server to determine the domain name's top-level domain (TLD). The root DNS server then directs the DNS server to a TLD server, which in turn directs the DNS server to a domain name server (DNS) that maintains the database of IP addresses for the domain name. The DNS server then queries the DNS server associated with the domain name to retrieve the IP address, which is then returned to the user's browser. This process can involve multiple DNS servers and can take several milliseconds to complete, although most modern DNS servers are optimized to minimize latency and ensure fast resolution times.
+
+One limitation of DNS resolution is that it can be slow due to the need to query multiple DNS servers. This is because DNS servers often cache the results of previous queries, which can lead to a delay if the DNS server needs to query other servers to find the IP address. Additionally, some DNS servers may be located in different geographic locations, which can result in slower response times due to the increased distance between the user's device and the DNS server. This can be particularly noticeable when accessing websites that are hosted in different countries or regions. Furthermore, some users may experience slower DNS resolution due to network congestion or other issues with their internet connection. For example, if a user is connected to a slow or unreliable internet connection, the DNS resolution process may be slowed down, leading to longer loading times for websites. Despite these limitations, DNS resolution remains an essential component of the internet, allowing users to access online resources with ease and convenience.
+
+In addition to its limitations, DNS resolution also has some interesting implications and applications. For instance, DNS resolution can be used to track user behavior and monitor online activity. Some companies and organizations use DNS servers to monitor user behavior and track online activity, which can raise concerns about online privacy and security. Furthermore, DNS resolution can be used to implement content filtering and censorship, as governments and organizations can use DNS servers to block access to certain websites or online resources. However, these applications also raise important questions about online freedom and access to information.
+
+In conclusion, DNS resolution is a complex and essential process that enables users to access online resources using easy-to-remember domain names. While it has some limitations and implications, DNS resolution remains a critical component of the internet, allowing users to access online resources with ease and convenience. By understanding how DNS resolution works and its limitations, users can take steps to optimize their DNS resolution experience and ensure fast and reliable access to online resources.
+
+(task 1 took 1430s)
+
+ALL TASKS DONE
+Run started: 2026-12-24 14:23:12
+Saving log to: C:\Users\HP\OneDrive\Desktop\bootcamp_rag_langchain_agentic\multi_agent_writing_team\run_human.txt
+Model: llama3.2 (local, Ollama) | human mode: ask
+
+######################################################################
+TASK 1 of 1: DNS resolution (10-12 words, max 2 rejections)
+######################################################################
+
+=== PLANNER: turning the task into a checklist ===
+Task: Explain 'DNS resolution' to a first-year university student in 10 to 12 words. Include a clear definition, one concrete example and one limitation or common misunderstanding.
+Checklist:
+  - DNS resolution is the process of finding a domain's IP address.
+  - When you type a website's URL, DNS resolution looks up its IP address.
+  - DNS resolution is not instantaneous, as it relies on DNS servers.
+Length rule (checked by Python): 10 to 12 words
+
+=== WORKER: writing the draft (attempt 1) ===
+Draft (47 words):
+DNS resolution is the process of finding a domain's IP address. When you type a website's URL, DNS resolution looks up its IP address. 
+
+For example, when you type google.com, DNS resolution finds its IP address. However, DNS resolution is not instantaneous, relying on DNS servers.
+
+=== REVIEWER: checking attempt 1 ===
+  Python word count: 47 (allowed 10-12) -> OUT OF RANGE
+  [MET] DNS resolution is the process of finding a domain's IP address.
+        evidence: "DNS resolution is the process of finding a domain's IP address." (quote found in draft: yes)
+  [MET] When you type a website's URL, DNS resolution looks up its IP address.
+        evidence: "When you type a website's URL, DNS resolution looks up its IP address." (quote found in draft: yes)
+  [NOT MET] DNS resolution is not instantaneous, as it relies on DNS servers.
+        evidence: "DNS resolution is not instantaneous, relying on DNS servers." (quote found in draft: yes)
+        (warning: marked NOT MET, but the evidence is a real quote from the draft, so the reviewer may be wrong)
+  Reviewer note (shown here, not sent to the worker): The draft does not clearly state that DNS resolution is not instantaneous, instead stating it relies on DNS servers. Consider rephrasing to 'DNS resolution is not instantaneous' to meet the requirement.
+  VERDICT: REJECTED (rejection 1 of 2)
+  Feedback for the worker: Too long: 47 words, need at most 12. Not satisfied: DNS resolution is not instantaneous, as it relies on DNS servers..
+
+[ROUTER] rejected 1 of 2 -> back to worker
+
+=== WORKER: writing the draft (attempt 2) ===
+Draft (42 words):
+DNS resolution is the process of finding a domain's IP address. When you type a website's URL, DNS resolution looks up its IP address. 
+
+For example, when you type google.com, DNS resolution finds its IP address. DNS resolution is not instantaneous.
+
+=== REVIEWER: checking attempt 2 ===
+  Python word count: 42 (allowed 10-12) -> OUT OF RANGE
+  [MET] DNS resolution is the process of finding a domain's IP address.
+        evidence: "DNS resolution is the process of finding a domain's IP address." (quote found in draft: yes)
+  [MET] When you type a website's URL, DNS resolution looks up its IP address.
+        evidence: "When you type a website's URL, DNS resolution looks up its IP address." (quote found in draft: yes)
+  [NOT MET] DNS resolution is not instantaneous, as it relies on DNS servers.
+        evidence: "DNS resolution is not instantaneous." (quote found in draft: yes)
+  Reviewer note (shown here, not sent to the worker): The draft incorrectly states that DNS resolution relies on DNS servers, when in fact it relies on DNS servers but the resolution itself is not instantaneous.
+  VERDICT: REJECTED (rejection 2 of 2)
+  Feedback for the worker: Too long: 42 words, need at most 12. Not satisfied: DNS resolution is not instantaneous, as it relies on DNS servers..
+
+[ROUTER] rejection limit reached, best draft is too poor -> human_review
+
+=== HUMAN REVIEW: the best draft is still too poor to return on its own ===
+Why a human is needed:
+  - far too long: 42 words, need at most 12
+Reviewer's last feedback: Too long: 42 words, need at most 12. Not satisfied: DNS resolution is not instantaneous, as it relies on DNS servers..
+
+Best draft (attempt 2, 42 words):
+DNS resolution is the process of finding a domain's IP address. When you type a website's URL, DNS resolution looks up its IP address. 
+
+For example, when you type google.com, DNS resolution finds its IP address. DNS resolution is not instantaneous.
+
+Accept this draft anyway? (yes/no):   Human ACCEPTED the draft.
+
+=== FINALIZE ===
+  Returning the draft the human accepted.
+
+======================================================================
+RESULT
+======================================================================
+Status: ACCEPTED by a human (the reviewer never approved it)
+Attempts: 2 | Rejections: 2
+  attempt 1: 47 words, 2/3 checklist items met, rejected
+  attempt 2: 42 words, 2/3 checklist items met, rejected
+Unresolved feedback: Too long: 42 words, need at most 12. Not satisfied: DNS resolution is not instantaneous, as it relies on DNS servers..
+
+FINAL TEXT:
+DNS resolution is the process of finding a domain's IP address. When you type a website's URL, DNS resolution looks up its IP address. 
+
+For example, when you type google.com, DNS resolution finds its IP address. DNS resolution is not instantaneous.
+
+(task 1 took 132s)
+
+ALL TASKS DONE

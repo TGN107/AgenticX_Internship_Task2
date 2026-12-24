@@ -1,0 +1,17 @@
+# topic | min words | max words | extra requirement (optional)
+
+# Normal tasks: a wide range, so the model has room to land inside it
+binary search | 100 | 220 |
+the Pythagorean theorem | 100 | 220 |
+supply and demand | 100 | 220 |
+photosynthesis | 100 | 220 |
+gradient descent | 100 | 220 |
+TCP three-way handshake | 100 | 220 |
+
+# Harder tasks: an extra rule that the reviewer has to check
+what causes tides | 100 | 220 | Use an analogy from everyday life.
+the central limit theorem | 100 | 220 | Do not use the word "average".
+
+# Forced best draft: a 1-word range that no draft will hit.
+# The draft should not be that bad, so no human is asked.
+DNS resolution | 100 | 101 |
