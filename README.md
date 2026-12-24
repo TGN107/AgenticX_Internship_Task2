@@ -6,10 +6,6 @@ Task used for every run: *"Explain `<topic>` to a first-year university student 
 
 Everything runs locally on **Ollama `llama3.2`**. There is no API key, no internet and no cost.
 
-- Author: _your name_
-- Repository: _paste GitHub link here_
-- Walkthrough video: _paste link here_
-
 > **Rule of the project:** the LLM writes and judges, Python decides. Word counts, the verdict, the rejection cap and the routing are all plain code.
 
 ---
